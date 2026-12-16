@@ -1,21 +1,21 @@
 {
-  "versionCode": 211,
-  "versionName": "1.13.2",
-  "url": "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-1.13.2.apk",
+  "versionCode": 215,
+  "versionName": "1.14.0",
+  "url": "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-1.14.0.apk",
   "mirrors": [
-    "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-1.13.2.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.13.2/app-1.13.2.apk"
+    "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-1.14.0.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.14.0/app-1.14.0.apk"
   ],
-  "md5": "22a1224a05b42ee8ad922c550767689f",
-  "size": 14578320,
-  "changelog": "1.13.2：锁屏 PIN 只存控制端（被控端零存储）；控制台亮屏/远控支持输入 PIN、可选保存到本机；远控先只读查屏幕状态，黑屏/锁屏先提示不预点亮；relay 新增端到端解锁与只读状态端点。",
+  "md5": "6d62388a8720e502e4acc33ca7ff521d",
+  "size": 14533586,
+  "changelog": "1.14.0：内置 MCP 服务层（POST /mcp，Streamable HTTP + JSON-RPC 2.0，15 个工具、read/control 两档 token、三态结果契约 sent/not_sent/unknown，维护端点 /api/mcp*）；主界面重构为底部 3 tab（首页 / 连接 / 设置）",
   "force": false,
-  "fullUrl": "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-full-1.13.2.apk",
+  "fullUrl": "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-full-1.14.0.apk",
   "fullMirrors": [
-    "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-full-1.13.2.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.13.2/app-full-1.13.2.apk"
+    "https://pub-d8e237cde8fb47949b9243811e8a7c8d.r2.dev/phoneagent/app-full-1.14.0.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.14.0/app-full-1.14.0.apk"
   ],
-  "fullMd5": "8ca884cc8625a0197c3a7bbce8d7104e",
-  "fullSize": 14581628,
-  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.13.2.apk（需先有该文件）"
+  "fullMd5": "faf7a2247c9de07abf353e07fc877a10",
+  "fullSize": 14535426,
+  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.14.0.apk（需先有该文件）"
 }
