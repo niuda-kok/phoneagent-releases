@@ -1,21 +1,21 @@
 {
-  "versionCode": 219,
-  "versionName": "1.16.1",
-  "url": "https://dl.kj168.cn/phoneagent/app-1.16.1.apk",
+  "versionCode": 220,
+  "versionName": "1.17.0",
+  "url": "https://dl.kj168.cn/phoneagent/app-1.17.0.apk",
   "mirrors": [
-    "https://dl.kj168.cn/phoneagent/app-1.16.1.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.1/app-1.16.1.apk"
+    "https://dl.kj168.cn/phoneagent/app-1.17.0.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.17.0/app-1.17.0.apk"
   ],
-  "md5": "a5cc48e2c9af6f485994d1a31bf1a6e1",
-  "size": 14610992,
-  "changelog": "1.16.1：修代理服务长连接 60 秒被切断——空闲超时改为整条连接语义（SOCKS5 / HTTP CONNECT 隧道与 HTTP 转发响应共用同一活跃时间，任一方向有字节就刷新，双向连续 60 秒无字节才关闭）；只有单向流量（大文件下载、流式接口、SSH 静默、心跳 >60s 的 WS）不再在 60 秒被切，客户端半关后活跃下行不再 61 秒硬切；握手阶段 60 秒超时不变",
+  "md5": "aee480718c9c498027a5b9b8b80b2884",
+  "size": 14612300,
+  "changelog": "1.17.0：代理服务空闲超时可配置——config.json 新增 proxyIdleTimeoutSec（默认 60，范围 30–600 秒，旧配置缺字段按 60）；GET /api/proxy 与 /api/status.proxy 返回 idleTimeoutSec，POST /api/proxy/config 新增 idleTimeoutSec（非整数或越界 400 invalid_idle_timeout），改完即时生效（停旧起新）；整条连接双向连续空闲满该时长才关",
   "force": false,
-  "fullUrl": "https://dl.kj168.cn/phoneagent/app-full-1.16.1.apk",
+  "fullUrl": "https://dl.kj168.cn/phoneagent/app-full-1.17.0.apk",
   "fullMirrors": [
-    "https://dl.kj168.cn/phoneagent/app-full-1.16.1.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.1/app-full-1.16.1.apk"
+    "https://dl.kj168.cn/phoneagent/app-full-1.17.0.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.17.0/app-full-1.17.0.apk"
   ],
-  "fullMd5": "95d959b1c3c18062f54b8f7bc97bcfc9",
-  "fullSize": 14612856,
-  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.16.1.apk（需先有该文件）"
+  "fullMd5": "85fee3b9dc53e2e330650d00048d8824",
+  "fullSize": 14614180,
+  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.17.0.apk（需先有该文件）"
 }
