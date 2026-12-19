@@ -1,21 +1,21 @@
 {
-  "versionCode": 217,
-  "versionName": "1.15.0",
-  "url": "https://dl.kj168.cn/phoneagent/app-1.15.0.apk",
+  "versionCode": 218,
+  "versionName": "1.16.0",
+  "url": "https://dl.kj168.cn/phoneagent/app-1.16.0.apk",
   "mirrors": [
-    "https://dl.kj168.cn/phoneagent/app-1.15.0.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.15.0/app-1.15.0.apk"
+    "https://dl.kj168.cn/phoneagent/app-1.16.0.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.0/app-1.16.0.apk"
   ],
-  "md5": "010be85104e702f8d00b3e361ca4e4d8",
-  "size": 14606092,
-  "changelog": "1.15.0：内置手机端代理服务——单端口（默认 1080）自动识别 SOCKS5 + HTTP 代理，让局域网/Tailscale 内设备把手机当网络出口；鉴权默认开（SOCKS5 RFC 1929 / HTTP Basic），拒绝 loopback/本机地址，配置即时生效，统计当前/累计连接与上下行；新增 /api/proxy、/api/proxy/config、/api/proxy/password/reset 端点与连接 tab「代理服务」卡片（关闭态 / 开启态）",
+  "md5": "10ffda33e596e9508a918412013e2fd0",
+  "size": 14609376,
+  "changelog": "1.16.0：代理服务出口策略——域名解析后 IPv6 优先（真正的 IPv6 在前、IPv4 在后），逐地址尝试连接、失败回退下一个；新增严格开关 ipv6Only（默认 false，开启后只连 IPv6，无 IPv6 可用 / IPv4 字面量目标一律拒绝：SOCKS5 0x04、HTTP 502），GET /api/proxy 与 /api/status 返回该字段，POST /api/proxy/config 可改、即时生效",
   "force": false,
-  "fullUrl": "https://dl.kj168.cn/phoneagent/app-full-1.15.0.apk",
+  "fullUrl": "https://dl.kj168.cn/phoneagent/app-full-1.16.0.apk",
   "fullMirrors": [
-    "https://dl.kj168.cn/phoneagent/app-full-1.15.0.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.15.0/app-full-1.15.0.apk"
+    "https://dl.kj168.cn/phoneagent/app-full-1.16.0.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.0/app-full-1.16.0.apk"
   ],
-  "fullMd5": "b8cf5c6139d8bfdeea02cfe7b9b8b8e1",
-  "fullSize": 14607928,
-  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.15.0.apk（需先有该文件）"
+  "fullMd5": "f5fb43688cfb4a7c02e42c871699951a",
+  "fullSize": 14611228,
+  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.16.0.apk（需先有该文件）"
 }
