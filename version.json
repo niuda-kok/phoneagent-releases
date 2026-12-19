@@ -1,21 +1,21 @@
 {
-  "versionCode": 218,
-  "versionName": "1.16.0",
-  "url": "https://dl.kj168.cn/phoneagent/app-1.16.0.apk",
+  "versionCode": 219,
+  "versionName": "1.16.1",
+  "url": "https://dl.kj168.cn/phoneagent/app-1.16.1.apk",
   "mirrors": [
-    "https://dl.kj168.cn/phoneagent/app-1.16.0.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.0/app-1.16.0.apk"
+    "https://dl.kj168.cn/phoneagent/app-1.16.1.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.1/app-1.16.1.apk"
   ],
-  "md5": "10ffda33e596e9508a918412013e2fd0",
-  "size": 14609376,
-  "changelog": "1.16.0：代理服务出口策略——域名解析后 IPv6 优先（真正的 IPv6 在前、IPv4 在后），逐地址尝试连接、失败回退下一个；新增严格开关 ipv6Only（默认 false，开启后只连 IPv6，无 IPv6 可用 / IPv4 字面量目标一律拒绝：SOCKS5 0x04、HTTP 502），GET /api/proxy 与 /api/status 返回该字段，POST /api/proxy/config 可改、即时生效",
+  "md5": "a5cc48e2c9af6f485994d1a31bf1a6e1",
+  "size": 14610992,
+  "changelog": "1.16.1：修代理服务长连接 60 秒被切断——空闲超时改为整条连接语义（SOCKS5 / HTTP CONNECT 隧道与 HTTP 转发响应共用同一活跃时间，任一方向有字节就刷新，双向连续 60 秒无字节才关闭）；只有单向流量（大文件下载、流式接口、SSH 静默、心跳 >60s 的 WS）不再在 60 秒被切，客户端半关后活跃下行不再 61 秒硬切；握手阶段 60 秒超时不变",
   "force": false,
-  "fullUrl": "https://dl.kj168.cn/phoneagent/app-full-1.16.0.apk",
+  "fullUrl": "https://dl.kj168.cn/phoneagent/app-full-1.16.1.apk",
   "fullMirrors": [
-    "https://dl.kj168.cn/phoneagent/app-full-1.16.0.apk",
-    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.0/app-full-1.16.0.apk"
+    "https://dl.kj168.cn/phoneagent/app-full-1.16.1.apk",
+    "https://github.com/niuda-kok/phoneagent-releases/releases/download/v1.16.1/app-full-1.16.1.apk"
   ],
-  "fullMd5": "f5fb43688cfb4a7c02e42c871699951a",
-  "fullSize": 14611228,
-  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.16.0.apk（需先有该文件）"
+  "fullMd5": "95d959b1c3c18062f54b8f7bc97bcfc9",
+  "fullSize": 14612856,
+  "note": "清单主源=R2，备用 CloudBase/GitHub。紧急回退：把 url/mirrors 换成 https://my1st-d9g6nk6x5d7dcde96-1253487365.tcloudbaseapp.com/phoneagent/app-1.16.1.apk（需先有该文件）"
 }
